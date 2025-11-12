@@ -1,4 +1,4 @@
-# NetworkSecurityETL
+# Phishing-Detection-MLOps-Pipeline
 
 An ETL pipeline for network security data: extract, transform, load, and optionally run ML predictions.
 
